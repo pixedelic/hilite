@@ -1,0 +1,239 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"color": {
+			"custom": true,
+			"defaultDuotone": false,
+			"defaultGradients": false,
+			"defaultPalette": false,
+			"palette": [
+				{
+					"color": "#f7f4ee",
+					"name": "Paper",
+					"slug": "paper"
+				},
+				{
+					"color": "#171717",
+					"name": "Ink",
+					"slug": "ink"
+				},
+				{
+					"color": "#2f6f73",
+					"name": "Teal",
+					"slug": "teal"
+				},
+				{
+					"color": "#b4532a",
+					"name": "Clay",
+					"slug": "clay"
+				},
+				{
+					"color": "#e2ded3",
+					"name": "Line",
+					"slug": "line"
+				},
+				{
+					"color": "#ffffff",
+					"name": "White",
+					"slug": "white"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1120px"
+		},
+		"spacing": {
+			"blockGap": true,
+			"margin": true,
+			"padding": true,
+			"spacingScale": {
+				"operator": "*",
+				"increment": 1.5,
+				"steps": 7,
+				"mediumStep": 1.5,
+				"unit": "rem"
+			},
+			"units": [
+				"px",
+				"rem",
+				"vh",
+				"vw",
+				"%"
+			]
+		},
+		"typography": {
+			"customFontSize": true,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif",
+					"name": "System Sans",
+					"slug": "system-sans"
+				},
+				{
+					"fontFamily": "Georgia, 'Times New Roman', Times, serif",
+					"name": "Editorial Serif",
+					"slug": "editorial-serif"
+				}
+			],
+			"fontSizes": [
+				{
+					"fluid": false,
+					"name": "Small",
+					"size": "0.875rem",
+					"slug": "small"
+				},
+				{
+					"fluid": false,
+					"name": "Base",
+					"size": "1rem",
+					"slug": "base"
+				},
+				{
+					"fluid": {
+						"min": "1.125rem",
+						"max": "1.25rem"
+					},
+					"name": "Medium",
+					"size": "1.2rem",
+					"slug": "medium"
+				},
+				{
+					"fluid": {
+						"min": "1.75rem",
+						"max": "2.5rem"
+					},
+					"name": "Large",
+					"size": "2rem",
+					"slug": "large"
+				},
+				{
+					"fluid": {
+						"min": "2.75rem",
+						"max": "5rem"
+					},
+					"name": "Display",
+					"size": "4rem",
+					"slug": "display"
+				}
+			]
+		},
+		"useRootPaddingAwareAlignments": true
+	},
+	"styles": {
+		"blocks": {
+			"core/button": {
+				"border": {
+					"radius": "4px"
+				},
+				"typography": {
+					"fontWeight": "700"
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"fontWeight": "700"
+				}
+			},
+			"core/post-date": {
+				"color": {
+					"text": "var:preset|color|teal"
+				},
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"textTransform": "uppercase"
+				}
+			}
+		},
+		"color": {
+			"background": "var:preset|color|paper",
+			"text": "var:preset|color|ink"
+		},
+		"elements": {
+			"button": {
+				"color": {
+					"background": "var:preset|color|ink",
+					"text": "var:preset|color|paper"
+				},
+				"spacing": {
+					"padding": {
+						"bottom": "0.75rem",
+						"left": "1rem",
+						"right": "1rem",
+						"top": "0.75rem"
+					}
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var:preset|font-size|display",
+					"fontWeight": "700",
+					"lineHeight": "0.95"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var:preset|font-size|large",
+					"fontWeight": "700",
+					"lineHeight": "1.05"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var:preset|color|ink"
+				},
+				":hover": {
+					"color": {
+						"text": "var:preset|color|teal"
+					}
+				}
+			}
+		},
+		"spacing": {
+			"blockGap": "1.5rem",
+			"padding": {
+				"bottom": "0",
+				"left": "var:preset|spacing|40",
+				"right": "var:preset|spacing|40",
+				"top": "0"
+			}
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|system-sans",
+			"fontSize": "var:preset|font-size|base",
+			"lineHeight": "1.65"
+		}
+	},
+	"templateParts": [
+		{
+			"area": "header",
+			"name": "header",
+			"title": "Header"
+		},
+		{
+			"area": "footer",
+			"name": "footer",
+			"title": "Footer"
+		}
+	],
+	"customTemplates": [
+		{
+			"name": "portfolio-index",
+			"postTypes": [
+				"page"
+			],
+			"title": "Portfolio Index"
+		},
+		{
+			"name": "resume",
+			"postTypes": [
+				"page"
+			],
+			"title": "Resume"
+		}
+	]
+}

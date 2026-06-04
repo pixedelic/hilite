@@ -1,0 +1,17 @@
+{
+	"core": null,
+	"phpVersion": "8.3",
+	"themes": [
+		"."
+	],
+	"plugins": [
+		"https://downloads.wordpress.org/plugin/theme-check.latest-stable.zip"
+	],
+	"config": {
+		"WP_DEBUG": true,
+		"WP_DEBUG_DISPLAY": true,
+		"SCRIPT_DEBUG": true
+	},
+	"port": 8888,
+	"testsPort": 8889
+}

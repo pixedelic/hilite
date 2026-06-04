@@ -1,0 +1,25 @@
+{
+	"name": "hilite",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Local development environment for the Hilite WordPress block theme.",
+	"engines": {
+		"node": "22.22.2",
+		"npm": ">=10"
+	},
+	"scripts": {
+		"wp-env:start": "wp-env start",
+		"wp-env:stop": "wp-env stop",
+		"wp-env:destroy": "wp-env destroy",
+		"wp-env:logs": "wp-env logs",
+		"wp:theme:activate": "wp-env run cli wp theme activate hilite",
+		"wp:theme:list": "wp-env run cli wp theme list",
+		"wp:theme-check:activate": "wp-env run cli wp plugin activate theme-check.latest-stable",
+		"wp:theme-check:status": "wp-env run cli wp plugin status theme-check.latest-stable",
+		"lint:json": "jq empty theme.json styles/serif.json styles/contrast.json",
+		"lint:php": "php -l functions.php && php -l index.php"
+	},
+	"devDependencies": {
+		"@wordpress/env": "^10.16.0"
+	}
+}

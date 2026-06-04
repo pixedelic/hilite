@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Serif",
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|editorial-serif"
+		},
+		"elements": {
+			"h1": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|editorial-serif"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|editorial-serif"
+				}
+			}
+		}
+	}
+}
